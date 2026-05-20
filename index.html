@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rigu Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- resume link -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- font aswesome ke liye -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <canvas id="matrix"></canvas>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">~RiGu.exe
+↵
+</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+         <!-- <li><a href="#resume">Resume</a></li> -->
+        <a href="#resume-section">Resume</a>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-btn" id="menuBtn">
+        ☰
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1><small><small>Ayeee,</small></small><span></span>I'm <span>Rintu</span></h1>
+
+      <h2 id="typing"></h2>
+
+      <p>
+        <b>visitor@rintu:~$
+./portfolio --user RiGu...</b>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <!-- open to opportunities -->
+     
+    <div class="status-box">
+  <span class="glow-dot"></span>
+  <span class="status-text">Open opportunities</span>
+</div>
+
+
+ <div class="scroll_up">
+  <b>&lt;/scroll&gt;</b>
+  <!-- <h2>  <i class="fa-solid fa-arrow-down"></i></h2> -->
+</div>
+
+<div class="arrowdown">
+     <i class="fa-solid fa-arrow-down"></i>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+      <p>
+        <b> <  CS undergrad(2nd year) from Chandigarh engineering college - Chandigarh, 
+          passionate about <i>AI/ML and frontend developer. </i>
+           Building smart systems and exploring new tech—nothing Special, just making computers guess better.
+
+Attention please - build my own AI assistant—one step closer to smarter automation. ></CS> </b>
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+
+  
+    
+         <!-- PYTHON POPUP -->
+
+<div class="popup" id="popup">
+
+  <div class="popup-box">
+
+    <div class="popup-header">
+      <span>~/.config/python.d</span>
+
+      <button id="closeBtn">X</button>
+    </div>
+
+    <div class="popup-content">
+
+      <p>$ cat .stack | grep python/</p>
+
+      <ul>
+        <li>→ Flask</li>
+        <li>→ FastAPI</li>
+        <li>→ OpenCV</li>
+        <li>→ NumPy</li>
+        <li>→ Pandas</li>
+        <li>→ AI Models</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</div>
+      <div class="skill-card" id="pythonBtn">
+     
+  <b>Python</b>
+</div>
+  <div class="skill-card"><b>Fronted developer</b></div>
+  <div class="skill-card"><b>MySQL</b></div>
+      <div class="skill-card"><b>Java</b></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>Jinx AI assistant</h3>
+        <p>AI desktop assistant with voice control.</p>
+        <button>Live Demo</button>
+      </div>
+
+      <div class="project-card">
+        <h3>Portfolio</h3>
+        <p>Portfolio with matrix effects.</p>
+        <button>View Project</button>
+      </div>
+
+      <!-- <div class="project-card">
+        <h3>Terminal UI</h3>
+        <p>Linux terminal inspired futuristic interface.</p>
+        <button>Open</button>
+      </div> -->
+
+    </div>
+  </section>
+
+
+
+
+
+
+<!-- RESUME SECTION -->
+<section id="resume-section" class="resume-section">
+
+  <h1 class="resume-title">
+    <span>$</span> wget resume.pdf
+  </h1>
+
+  <a href="./resume.pdf" download class="resume-box">
+    <i class="fa-solid fa-file-arrow-down"></i>
+    <span><b>Download Resume</b></span>
+  </a>
+
+</section>
+
+
+
+
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-box">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button>Send Message</button>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <!-- FOOTER -->
+
+   <div class="footer">
+      
+    <div>
+<h3> <span>$</span> Thank you for visiting!</h3>
+
+<h3>Looking forward to connecting with you.</h3>
+
+</div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
